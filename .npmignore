@@ -1,0 +1,17 @@
+.idea/
+.github/
+.nyc_output/
+docs/
+openssl/
+bin/
+node_modules/
+
+/.eslintignore
+/.eslintrc.js
+/.gitignore
+/HISTORY.md
+/.mocharc.yaml
+/.npmignore
+/tsconfig.json
+
+test/**.spec.js
